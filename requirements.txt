@@ -1,0 +1,33 @@
+# ViSoBERT Sentiment Analysis Pipeline
+# Dependencies for multitask learning with few-shot/zero-shot capabilities
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# HuggingFace Ecosystem
+transformers>=4.36.0
+datasets>=2.16.0
+tokenizers>=0.15.0
+accelerate>=0.25.0
+
+# Parameter-Efficient Fine-Tuning
+peft>=0.7.0
+
+# Scientific Computing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine Learning Utilities
+scikit-learn>=1.3.0
+
+# Logging and Utilities
+tqdm>=4.66.0
+
+# Optional: For better performance tracking
+# wandb>=0.16.0
+# tensorboard>=2.15.0
+
+# Optional: For model optimization
+# bitsandbytes>=0.41.0  # 8-bit optimization
+# sentencepiece>=0.1.99  # Some tokenizers need this
